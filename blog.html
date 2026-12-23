@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog | Michael Nico Suarez</title>
+<meta name="description" content="What I learn in software engineering and AI agents.">
+<meta property="og:title" content="Blog | Michael Nico Suarez">
+<meta property="og:description" content="What I learn in software engineering and AI agents.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a href="index.html" class="logo" aria-label="Michael Suarez, back to top">Michael Suarez</a><div><a href="index.html#journey">Journey</a><a href="index.html#skills">Skills</a><a href="index.html#projects">Projects</a><a href="blog.html">Blog</a></div></header>
+<main id="blog" class="view">
+<h1>Blog</h1>
+<p class="lead">What I learn in software engineering and AI agents.</p>
+<p>First post coming soon. I will share one lesson at a time, each with working code on GitHub.</p>
+</main>
+<footer>© 2026 Michael Nico Suarez</footer>
+<button id="up" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>{
+const up=document.getElementById('up'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+const see=()=>up.classList.toggle('on',scrollY>500);
+addEventListener('scroll',see,{passive:true});see();
+up.onclick=()=>scrollTo({top:0,behavior:calm.matches?'instant':'smooth'});
+}</script>
+</body>
+</html>
